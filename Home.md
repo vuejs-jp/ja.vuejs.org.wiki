@@ -1,1 +1,9 @@
-Welcome to the ja.vuejs.org wiki!
+# Vue.js 公式サイト日本語翻訳ガイド
+
+ようこそ、Vue.js 公式サイト日本語翻訳レポジトリへ！
+
+翻訳プロジェクトに貢献したい方は、「[CONTRIBUTING](https://github.com/vuejs-jp/ja.vuejs.org/blob/lang-ja/.github/CONTRIBUTING.md)」の内容を一読の上、お願いします。
+
+## 文字の表記
+
+- [ひらがなと漢字の使い分け](https://github.com/vuejs-jp/ja.vuejs.org/wiki/%E3%81%B2%E3%82%89%E3%81%8C%E3%81%AA%E3%81%A8%E6%BC%A2%E5%AD%97%E3%81%AE%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91)
