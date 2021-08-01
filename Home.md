@@ -11,4 +11,4 @@
 
 ## 記号の表記と用途
 
-- [かっこ]()
+- [かっこ](https://github.com/vuejs-jp/ja.vuejs.org/wiki/%E3%81%8B%E3%81%A3%E3%81%93)
